@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Simple Tokenizer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Simple Tokenizer</h1>
+
+    <h2>Encode Text → Token IDs</h2>
+    <textarea
+      id="inputText"
+      rows="3"
+      placeholder="Enter text to encode..."
+    ></textarea>
+    <button onclick="doEncode()">Encode</button>
+    <div class="output" id="encodeOutput"></div>
+
+    <h2>Decode Token IDs → Text</h2>
+    <input
+      id="inputIds"
+      placeholder="Enter IDs separated by spaces (e.g., 0 1 2)"
+    />
+    <button onclick="doDecode()">Decode</button>
+    <div class="output" id="decodeOutput"></div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
